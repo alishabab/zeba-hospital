@@ -1,0 +1,413 @@
+{
+  "hospital": {
+    "name": "Zeba Saifi Hospital",
+    "tagline": "Good health begins with good care.",
+    "description": "Thoughtful care. Clear answers. A team that puts you first. Welcome to a place where your health feels a little more personal.",
+    "email": "",
+    "phone": "",
+    "address": "Hospital address will be added soon.",
+    "hours": "Contact the hospital for consultation timings.",
+    "bookingUrl": "",
+    "sampleNotice": "This website currently includes sample profiles and media. Please contact the hospital to confirm services, doctors and availability.",
+    "brandName": "Zeba Saifi",
+    "brandSubtitle": "H O S P I T A L"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/"
+    },
+    {
+      "label": "Departments",
+      "href": "/departments/"
+    },
+    {
+      "label": "Find a doctor",
+      "href": "/doctors/"
+    },
+    {
+      "label": "About us",
+      "href": "/about/"
+    }
+  ],
+  "media": {
+    "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+    "video": "https://file-examples.com/storage/fe6a12a2b66b152a2a12234/2017/04/file_example_MP4_480_1_5MG.mp4",
+    "sample": true
+  },
+  "values": [
+    {
+      "icon": "heart",
+      "title": "People before everything",
+      "description": "Care that starts with listening, and a team that takes the time to understand you."
+    },
+    {
+      "icon": "shield",
+      "title": "Confidence in your care",
+      "description": "Clear information and accessible hospital documents, so you can make informed decisions."
+    },
+    {
+      "icon": "sparkles",
+      "title": "A simpler health journey",
+      "description": "Find your doctor, explore our departments and plan your next visit, all in one place."
+    }
+  ],
+  "departments": [
+    {
+      "slug": "imaging",
+      "name": "Imaging",
+      "eyebrow": "A clearer picture of your health",
+      "description": "Understand your next step with diagnostic imaging and a team ready to guide you through the process.",
+      "icon": "scan",
+      "color": "blue",
+      "services": [
+        "Diagnostic imaging enquiries",
+        "Scan preparation guidance",
+        "Report collection assistance"
+      ],
+      "visitNote": "Please bring your doctor's referral and previous reports. Contact the hospital to confirm the available scans, preparation instructions and timings.",
+      "documents": [
+        {
+          "id": "imaging-noc",
+          "title": "Imaging NOC",
+          "type": "No-objection certificate",
+          "status": "Awaiting hospital document",
+          "url": null
+        },
+        {
+          "id": "imaging-licence",
+          "title": "Imaging licence",
+          "type": "Department licence",
+          "status": "Awaiting hospital document",
+          "url": null
+        }
+      ],
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "slug": "pharmacy",
+      "name": "Pharmacy",
+      "eyebrow": "Support for every prescription",
+      "description": "A convenient place to ask about your prescription, medicine availability and the next steps in your care.",
+      "icon": "pill",
+      "color": "peach",
+      "services": [
+        "Prescription medicine enquiries",
+        "Medicine availability assistance",
+        "Prescription collection guidance"
+      ],
+      "visitNote": "Bring a valid prescription when visiting the pharmacy. Contact the hospital to check opening hours and medicine availability before your visit.",
+      "documents": [
+        {
+          "id": "pharmacy-noc",
+          "title": "Pharmacy NOC",
+          "type": "No-objection certificate",
+          "status": "Awaiting hospital document",
+          "url": null
+        },
+        {
+          "id": "pharmacy-licence",
+          "title": "Pharmacy licence",
+          "type": "Drug licence",
+          "status": "Awaiting hospital document",
+          "url": null
+        }
+      ],
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    }
+  ],
+  "doctors": [
+    {
+      "id": "aisha-khan",
+      "name": "Dr. Aisha Khan",
+      "specialty": "General Medicine",
+      "qualification": "MBBS, MD",
+      "experience": "12 years",
+      "languages": ["English", "Hindi", "Urdu"],
+      "days": "Mon, Wed, Fri",
+      "time": "10:00 AM – 1:00 PM",
+      "initials": "AK",
+      "color": "blue",
+      "featured": true,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "id": "rahul-sharma",
+      "name": "Dr. Rahul Sharma",
+      "specialty": "Radiology",
+      "qualification": "MBBS, MD",
+      "experience": "10 years",
+      "languages": ["English", "Hindi"],
+      "days": "Tue, Thu, Sat",
+      "time": "11:00 AM – 2:00 PM",
+      "initials": "RS",
+      "color": "peach",
+      "featured": true,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "id": "sana-saifi",
+      "name": "Dr. Sana Saifi",
+      "specialty": "Family Medicine",
+      "qualification": "MBBS, DNB",
+      "experience": "8 years",
+      "languages": ["English", "Hindi", "Urdu"],
+      "days": "Mon, Tue, Thu",
+      "time": "4:00 PM – 7:00 PM",
+      "initials": "SS",
+      "color": "sage",
+      "featured": true,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "id": "arjun-mehta",
+      "name": "Dr. Arjun Mehta",
+      "specialty": "General Medicine",
+      "qualification": "MBBS, MD",
+      "experience": "9 years",
+      "languages": ["English", "Hindi"],
+      "days": "Wed, Fri, Sat",
+      "time": "9:00 AM – 12:00 PM",
+      "initials": "AM",
+      "color": "lavender",
+      "featured": false,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "id": "noor-ahmed",
+      "name": "Dr. Noor Ahmed",
+      "specialty": "Radiology",
+      "qualification": "MBBS, DNB",
+      "experience": "7 years",
+      "languages": ["English", "Urdu"],
+      "days": "Mon, Wed, Sat",
+      "time": "2:00 PM – 5:00 PM",
+      "initials": "NA",
+      "color": "sage",
+      "featured": false,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    },
+    {
+      "id": "meera-gupta",
+      "name": "Dr. Meera Gupta",
+      "specialty": "Family Medicine",
+      "qualification": "MBBS, MD",
+      "experience": "11 years",
+      "languages": ["English", "Hindi"],
+      "days": "Tue, Thu, Fri",
+      "time": "10:00 AM – 1:00 PM",
+      "initials": "MG",
+      "color": "peach",
+      "featured": false,
+      "sample": true,
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+    }
+  ],
+  "gallery": [
+    {
+      "id": "welcome",
+      "title": "A warm welcome",
+      "description": "Reception and patient services",
+      "type": "photo",
+      "category": "Our hospital",
+      "featured": true,
+      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    },
+    {
+      "id": "imaging",
+      "title": "A closer look at imaging",
+      "description": "Our imaging department",
+      "type": "photo",
+      "category": "Departments",
+      "featured": true,
+      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    },
+    {
+      "id": "pharmacy",
+      "title": "Here for your everyday care",
+      "description": "Our pharmacy",
+      "type": "photo",
+      "category": "Departments",
+      "featured": true,
+      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    },
+    {
+      "id": "tour",
+      "title": "Step inside our hospital",
+      "description": "A video introduction",
+      "type": "video",
+      "category": "Our hospital",
+      "featured": false,
+      "url": "https://file-examples.com/storage/fe6a12a2b66b152a2a12234/2017/04/file_example_MP4_480_1_5MG.mp4",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    },
+    {
+      "id": "consultation",
+      "title": "Space to feel at ease",
+      "description": "Consultation spaces",
+      "type": "photo",
+      "category": "Our hospital",
+      "featured": false,
+      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    },
+    {
+      "id": "team",
+      "title": "The people behind your care",
+      "description": "Meet our team",
+      "type": "photo",
+      "category": "Our team",
+      "featured": false,
+      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true
+    }
+  ],
+  "documents": [
+    {
+      "id": "registration",
+      "title": "Hospital registration",
+      "type": "Registration certificate",
+      "status": "Awaiting hospital document",
+      "url": null
+    },
+    {
+      "id": "hospital-noc",
+      "title": "Hospital NOC",
+      "type": "No-objection certificate",
+      "status": "Awaiting hospital document",
+      "url": null
+    },
+    {
+      "id": "hospital-licence",
+      "title": "Hospital licence",
+      "type": "Operating licence",
+      "status": "Awaiting hospital document",
+      "url": null
+    },
+    {
+      "id": "fire-noc",
+      "title": "Fire safety NOC",
+      "type": "Safety certificate",
+      "status": "Awaiting hospital document",
+      "url": null
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I book an appointment?",
+      "answer": "Use our appointment page to prepare your visit details. If hospital contact details are available, you can send your request by email or call the hospital. Your appointment is confirmed only when the hospital confirms it."
+    },
+    {
+      "question": "What should I bring to my first visit?",
+      "answer": "Bring a photo ID, any previous medical reports, your current prescriptions and a list of medicines you take. The hospital can help with any other requirements before your visit."
+    },
+    {
+      "question": "Where can I see the hospital's licences?",
+      "answer": "Hospital documents will be available on the About us page. Imaging and Pharmacy documents have their own sections on each department page. Documents marked as awaiting upload are not yet available."
+    },
+    {
+      "question": "How can I find the right doctor?",
+      "answer": "Visit Find a doctor to search by name or specialty and filter by specialty and language. The current profiles are sample data and should be confirmed with the hospital."
+    }
+  ],
+  "content": {
+    "home": {
+      "eyebrow": "WELCOME TO ZEBA SAIFI HOSPITAL",
+      "title": "Care that feels",
+      "titleLine": "close to",
+      "titleAccent": "home.",
+      "introEyebrow": "GOOD CARE. GOOD PEOPLE.",
+      "introTitle": "Big on care.",
+      "introTitleLine": "Personal by nature.",
+      "introLead": "A hospital should feel like a place you can turn to. For answers. For reassurance. For a healthier tomorrow.",
+      "introDescription": "At Zeba Saifi Hospital, we believe the little things make a big difference. A conversation without a rush. A friendly face. Care that makes you feel seen, heard and understood.",
+      "introSignoff": "Your wellbeing. At the heart of what we do.",
+      "departmentsEyebrow": "HERE FOR WHAT YOU NEED",
+      "departmentsTitle": "Care, in the right direction.",
+      "departmentsNote": "A connected approach to your everyday health.",
+      "doctorsEyebrow": "MEET THE PEOPLE WHO CARE",
+      "doctorsTitle": "A familiar face.",
+      "doctorsTitleLine": "A helping hand.",
+      "doctorsDescription": "Get to know the people behind your care. Find a doctor who feels right for you.",
+      "valuesEyebrow": "THE WAY WE CARE",
+      "valuesTitle": "It’s the little things",
+      "valuesTitleLine": "that make us, us.",
+      "galleryEyebrow": "A LOOK AROUND",
+      "galleryTitle": "A place built around you."
+    },
+    "departments": {
+      "eyebrow": "Our departments",
+      "title": "The right care. Right here.",
+      "description": "Explore our departments, find helpful information and feel more prepared for your next visit."
+    },
+    "doctors": {
+      "eyebrow": "Find a doctor",
+      "title": "Your care starts with a connection.",
+      "description": "Find a friendly face for your health journey. Explore our doctors by name, specialty or the language you’re most comfortable with."
+    },
+    "gallery": {
+      "eyebrow": "Our gallery",
+      "title": "A little look inside.",
+      "description": "Get a feel for our hospital, our departments and the people who make it a place of care."
+    },
+    "appointment": {
+      "eyebrow": "Book an appointment",
+      "title": "A little time for your health.",
+      "description": "Take the first step towards your next visit. Prepare an appointment request and connect with the hospital to confirm the details."
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": "A little closer. A lot more care.",
+      "description": "Welcome to Zeba Saifi Hospital. A place where thoughtful care and a personal approach come together.",
+      "introEyebrow": "OUR REASON FOR BEING",
+      "introTitle": "Healthcare starts",
+      "introTitleLine": "with human connection.",
+      "paragraphs": [
+        "We believe everyone deserves to feel comfortable asking questions, to understand their care and to be treated with kindness.",
+        "From finding the right doctor to preparing for a department visit, our aim is to make each step a little clearer, simpler and more personal."
+      ],
+      "valuesEyebrow": "WHAT MATTERS TO US",
+      "valuesTitle": "A thoughtful approach, every day."
+    },
+    "cta": {
+      "eyebrow": "LET’S TAKE THE NEXT STEP",
+      "title": "Your health deserves",
+      "titleLine": "a little more attention.",
+      "description": "We’re here to help you start feeling better about your care."
+    },
+    "faq": {
+      "eyebrow": "A LITTLE CLARITY",
+      "title": "A few things",
+      "titleLine": "you might be wondering.",
+      "description": "Good care starts with clear answers."
+    },
+    "documents": {
+      "eyebrow": "OPEN & TRANSPARENT",
+      "title": "Trust, in black and white.",
+      "description": "A place for our NOCs, licences and registration documents. Documents will be available to view once uploaded by the hospital."
+    },
+    "footer": {
+      "title": "A little closer.",
+      "titleLine": "A little more cared for.",
+      "description": "Compassion is at the heart of everything we do."
+    }
+  }
+}

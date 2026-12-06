@@ -1,0 +1,31 @@
+{
+  "name": "zeba-saifi-hospital",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "preview": "serve out",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "16.5.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.5.0",
+    "prettier": "^3.10.2",
+    "serve": "^14.2.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0"
+  }
+}
