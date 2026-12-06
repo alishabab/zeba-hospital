@@ -42,6 +42,7 @@ Department routes are generated from the JSON using `generateStaticParams`. Add 
 Edit `src/data/hospital.json` and rebuild:
 
 - `hospital`: name, description, contact details, address, hours and optional external `bookingUrl`.
+- `hospital.logo`: logo image path (currently `/logo.png`, copied from the supplied logo). The header, footer and browser icon use it, including on GitHub Pages subpaths.
 - `navigation`: menu labels and routes.
 - `departments`: descriptions, services, visit notes and department-specific documents.
 - `doctors`: doctor details, individual image URLs, languages, specialty, consultation days and times. `featured` chooses home-page profiles, and `sample` controls the sample label.
@@ -56,6 +57,10 @@ Doctor names, qualifications and schedules are explicitly labelled as sample pro
 ### Adding documents
 
 Place approved PDFs in `public/documents/`, then set the corresponding document's `url` to `/documents/your-file.pdf` and `status` to an appropriate description. Files are copied into the export, and document links automatically respect the GitHub Pages base path. External HTTPS document URLs also work. A `null` URL displays “Awaiting hospital document” without a broken download link.
+
+### Color theme
+
+The header's appearance button offers **Light**, **Dark** and **System**. First visits follow the operating system's color scheme. An explicit choice is remembered in local storage across page navigation and later visits; choosing System resumes following system changes. The theme is applied before hydration to avoid a flash of the wrong palette. This runs entirely in the browser and works with the static export.
 
 ### Appointment requests
 

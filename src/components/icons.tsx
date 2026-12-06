@@ -15,6 +15,8 @@ import {
   MapPin,
   Menu,
   Microscope,
+  Monitor,
+  Moon,
   MoveUpRight,
   Phone,
   Pill,
@@ -25,6 +27,7 @@ import {
   ShieldCheck,
   Sparkles,
   Stethoscope,
+  Sun,
   Users,
   X,
 } from "lucide-react";
@@ -46,6 +49,8 @@ const icons = {
   location: MapPin,
   menu: Menu,
   microscope: Microscope,
+  monitor: Monitor,
+  moon: Moon,
   external: MoveUpRight,
   phone: Phone,
   pill: Pill,
@@ -56,6 +61,7 @@ const icons = {
   shield: ShieldCheck,
   sparkles: Sparkles,
   stethoscope: Stethoscope,
+  sun: Sun,
   users: Users,
   close: X,
 };

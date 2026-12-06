@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { data } from "@/lib/data";
+import { assetPath, data } from "@/lib/data";
 import { Icon } from "./icons";
+import { ThemeToggle } from "./theme-toggle";
 
 export function Brand({ light = false }: { light?: boolean }) {
   return (
@@ -13,9 +14,13 @@ export function Brand({ light = false }: { light?: boolean }) {
       aria-label={`${data.hospital.name} home`}
       className={`brand ${light ? "brand-light" : ""}`}
     >
-      <span className="brand-mark">
-        <Icon name="plus" size={33} />
-      </span>
+      <img
+        className="brand-logo"
+        src={assetPath(data.hospital.logo)}
+        alt=""
+        width={56}
+        height={56}
+      />
       <span>
         {data.hospital.brandName}
         <span className="brand-subtitle">{data.hospital.brandSubtitle}</span>
@@ -69,19 +74,22 @@ export function Header() {
               </Link>
             ))}
           </nav>
-          <Link className="button button-blue header-appointment" href="/appointment/">
-            Book an appointment <Icon name="diagonal" size={17} />
-          </Link>
-          <button
-            type="button"
-            className="menu-toggle"
-            aria-label={open ? "Close navigation" : "Open navigation"}
-            aria-expanded={open}
-            aria-controls="mobile-navigation"
-            onClick={() => setOpen(!open)}
-          >
-            <Icon name={open ? "close" : "menu"} size={25} />
-          </button>
+          <div className="header-actions">
+            <Link className="button button-blue header-appointment" href="/appointment/">
+              Book an appointment <Icon name="diagonal" size={17} />
+            </Link>
+            <ThemeToggle />
+            <button
+              type="button"
+              className="menu-toggle"
+              aria-label={open ? "Close navigation" : "Open navigation"}
+              aria-expanded={open}
+              aria-controls="mobile-navigation"
+              onClick={() => setOpen(!open)}
+            >
+              <Icon name={open ? "close" : "menu"} size={25} />
+            </button>
+          </div>
         </div>
         {open && (
           <nav id="mobile-navigation" aria-label="Mobile navigation" className="mobile-nav">

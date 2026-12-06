@@ -10,6 +10,7 @@
     "bookingUrl": "",
     "sampleNotice": "This website currently includes sample profiles and media. Please contact the hospital to confirm services, doctors and availability.",
     "brandName": "Zeba Saifi",
+    "logo": "/logo.png",
     "brandSubtitle": "H O S P I T A L"
   },
   "navigation": [
