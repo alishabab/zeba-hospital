@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { data } from "@/lib/data";
+import { pageMetadata } from "@/lib/seo";
 import { Icon, type IconName } from "@/components/icons";
 import {
   AppointmentCTA,
@@ -9,6 +10,8 @@ import {
   FAQ,
   SampleImage,
 } from "@/components/ui";
+
+export const metadata = pageMetadata("home");
 
 export default function Home() {
   const content = data.content.home;
@@ -60,7 +63,7 @@ export default function Home() {
                 </span>
                 <Icon name="plus" size={24} />
               </div>
-              <SampleImage alt="Zeba Saifi Hospital" className="hero-sample" />
+              <SampleImage alt={data.hospital.name} className="hero-sample" />
               <div className="hero-image-caption">
                 <span>
                   Your care.
@@ -179,7 +182,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="doctor-grid">
+          <div className="doctor-grid doctor-grid-featured">
             {data.doctors
               .filter((doctor) => doctor.featured)
               .map((doctor) => (

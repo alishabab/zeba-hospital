@@ -1,8 +1,8 @@
+import { pageMetadata } from "@/lib/seo";
 import { data } from "@/lib/data";
-import type { Metadata } from "next";
 import { Gallery } from "@/components/gallery";
 import { AppointmentCTA, PageHero } from "@/components/ui";
-export const metadata: Metadata = { title: "Gallery" };
+export const metadata = pageMetadata("gallery");
 export default function GalleryPage() {
   return (
     <>

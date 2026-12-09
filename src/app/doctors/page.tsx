@@ -1,9 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import { data } from "@/lib/data";
-import type { Metadata } from "next";
 import { DoctorDirectory } from "@/components/doctor-directory";
 import { AppointmentCTA, PageHero } from "@/components/ui";
 
-export const metadata: Metadata = { title: "Find a doctor" };
+export const metadata = pageMetadata("doctors");
 export default function DoctorsPage() {
   return (
     <>

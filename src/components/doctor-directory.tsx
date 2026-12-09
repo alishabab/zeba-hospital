@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { data } from "@/lib/data";
+import { data, type Doctor } from "@/lib/data";
 import { DoctorCard } from "./ui";
 import { Icon } from "./icons";
 
@@ -9,15 +9,18 @@ export function DoctorDirectory() {
   const [query, setQuery] = useState("");
   const [specialty, setSpecialty] = useState("");
   const [language, setLanguage] = useState("");
-  const specialties = [...new Set(data.doctors.map((doctor) => doctor.specialty))];
-  const languages = [...new Set(data.doctors.flatMap((doctor) => doctor.languages))];
-  const doctors = data.doctors.filter(
+  const allDoctors: Doctor[] = data.doctors;
+  const specialties = [
+    ...new Set(allDoctors.flatMap((doctor) => (doctor.specialty ? [doctor.specialty] : []))),
+  ];
+  const languages = [...new Set(allDoctors.flatMap((doctor) => doctor.languages ?? []))];
+  const doctors = allDoctors.filter(
     (doctor) =>
-      `${doctor.name} ${doctor.specialty} ${doctor.qualification}`
+      `${doctor.name} ${doctor.specialty ?? ""} ${doctor.qualification}`
         .toLowerCase()
         .includes(query.trim().toLowerCase()) &&
       (!specialty || doctor.specialty === specialty) &&
-      (!language || doctor.languages.includes(language)),
+      (!language || doctor.languages?.includes(language)),
   );
   const filtered = Boolean(query || specialty || language);
   function reset() {
@@ -27,35 +30,41 @@ export function DoctorDirectory() {
   }
   return (
     <section className="section doctor-directory">
-      <div className="filter-bar">
+      <div
+        className={`filter-bar ${!specialties.length && !languages.length ? "filter-bar-search-only" : ""}`}
+      >
         <label className="search-field">
-          <span className="sr-only">Search doctors by name or specialty</span>
+          <span className="sr-only">Search doctors by name, qualification or specialty</span>
           <Icon name="search" size={21} />
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search by name or specialty…"
+            placeholder="Search by name, qualification or specialty…"
             type="search"
           />
         </label>
-        <label className="select-field">
-          <span>Specialty</span>
-          <select value={specialty} onChange={(event) => setSpecialty(event.target.value)}>
-            <option value="">All specialties</option>
-            {specialties.map((item) => (
-              <option key={item}>{item}</option>
-            ))}
-          </select>
-        </label>
-        <label className="select-field">
-          <span>Language</span>
-          <select value={language} onChange={(event) => setLanguage(event.target.value)}>
-            <option value="">All languages</option>
-            {languages.map((item) => (
-              <option key={item}>{item}</option>
-            ))}
-          </select>
-        </label>
+        {specialties.length > 0 && (
+          <label className="select-field">
+            <span>Specialty</span>
+            <select value={specialty} onChange={(event) => setSpecialty(event.target.value)}>
+              <option value="">All specialties</option>
+              {specialties.map((item) => (
+                <option key={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+        )}
+        {languages.length > 0 && (
+          <label className="select-field">
+            <span>Language</span>
+            <select value={language} onChange={(event) => setLanguage(event.target.value)}>
+              <option value="">All languages</option>
+              {languages.map((item) => (
+                <option key={item}>{item}</option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
       <div className="results-row">
         <p role="status" aria-live="polite">

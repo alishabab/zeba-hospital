@@ -17,6 +17,7 @@ npm run dev
 npm run lint
 npm run typecheck
 npm run build
+npm run check:seo
 npm run preview
 ```
 
@@ -41,26 +42,41 @@ Department routes are generated from the JSON using `generateStaticParams`. Add 
 
 Edit `src/data/hospital.json` and rebuild:
 
-- `hospital`: name, description, contact details, address, hours and optional external `bookingUrl`.
+- `hospital`: name, description, contact details, address, hours and optional external `bookingUrl`. `hospital.name` is the single source for the full one-line name in the header and footer.
 - `hospital.logo`: logo image path (currently `/logo.png`, copied from the supplied logo). The header, footer and browser icon use it, including on GitHub Pages subpaths.
 - `navigation`: menu labels and routes.
-- `departments`: descriptions, services, visit notes and department-specific documents.
+- `departments`: descriptions, services, visit notes, cover image, `sample` image label, document-section text and department-specific documents.
 - `doctors`: doctor details, individual image URLs, languages, specialty, consultation days and times. `featured` chooses home-page profiles, and `sample` controls the sample label.
-- `gallery`: individual media URLs, thumbnails, captions, categories and media types. `featured` chooses home-page images.
+- `gallery`: individual media URLs, thumbnails, captions, categories and media types. `featured` chooses home-page images. Set `department` to a department slug (for example, `"pharmacy"`) to also show an item in that department's photo/video gallery; use `null` for general hospital media.
 - `media`: the sample image and video URLs supplied for this project.
 - `documents`: hospital registration, NOCs and licences.
 - `values` and `faqs`: informational content.
 - `content`: page headings, descriptions and section copy.
+- `seo`: canonical site URL, locale and each page's search/social title and description. Each department has its own `seo` title and description.
 
-Doctor names, qualifications and schedules are explicitly labelled as sample profiles. Replace the entries with verified hospital data before publishing. Set each doctor's or gallery item's `sample` to `false` when real content is ready; `media.sample` controls shared image labels. Update or empty `hospital.sampleNotice` after replacing all sample data. No fabricated contact details or certifications are displayed.
+Set `sample: true` for preview-only doctor or gallery entries and `sample: false` for supplied hospital content. `media.sample` controls shared image labels. An empty `hospital.sampleNotice` hides the footer notice. No fabricated contact details or certifications are displayed.
+
+The current JSON contains Dr Shadab Ali and Dr Firdaus Parveen, their supplied MBBS/MD qualifications and profile pictures, the hospital photograph, four pharmacy photographs and the pharmacy licence URL. Unprovided doctor specialties, experience and consultation times are `null`; languages are an empty array. These fields are hidden until supplied. Specialty and language filters appear automatically when the corresponding doctor data is added. Add more doctors to `doctors`, images to `gallery` and documents to a department's `documents` array, then rebuild; no component changes are needed.
 
 ### Adding documents
 
 Place approved PDFs in `public/documents/`, then set the corresponding document's `url` to `/documents/your-file.pdf` and `status` to an appropriate description. Files are copied into the export, and document links automatically respect the GitHub Pages base path. External HTTPS document URLs also work. A `null` URL displays “Awaiting hospital document” without a broken download link.
 
+Only document entries present in the JSON are displayed. To hide a document, omit its entry from the relevant `documents` array; adding it back restores its card automatically. The Pharmacy NOC is currently omitted, while the Pharmacy licence remains visible.
+
 ### Color theme
 
 The header's appearance button offers **Light**, **Dark** and **System**. First visits follow the operating system's color scheme. An explicit choice is remembered in local storage across page navigation and later visits; choosing System resumes following system changes. The theme is applied before hydration to avoid a flash of the wrong palette. This runs entirely in the browser and works with the static export.
+
+### Search engines and social sharing
+
+All eight public pages export unique titles and descriptions, canonical URLs, Open Graph tags and Twitter large-image cards in their static HTML. The social preview image always uses `media.image`, currently the supplied hospital photograph. Hospital and website JSON-LD uses the configured name, photo, address and available contact details. Keep `hospital.postalAddress` in sync with the visible `hospital.address`; no consultation hours, ratings or medical specialties are invented for structured data.
+
+`sitemap.xml` lists every public page and department. `robots.txt` allows crawling and references that sitemap; 404 pages remain `noindex`. On a GitHub Pages project site, this robots file lives beneath the repository subpath. Crawlers only apply robots rules served from the domain root, so the domain owner's root robots file remains authoritative. The sitemap can still be submitted directly to a search engine.
+
+Set `seo.siteUrl` to the full public site URL, including any project subpath. Its initial value is the default GitHub Pages URL for this repository. The GitHub Actions deployment overrides it with the actual Pages URL through `NEXT_PUBLIC_SITE_URL`, including custom domains. For other hosts, update the JSON value or supply that build-time environment variable. URLs use the public site address even when previewed on localhost.
+
+Run `npm run check:seo` after building to verify the exported metadata, hospital image, unique descriptions, structured address, sitemap coverage and 404 indexing. The deployment workflow runs this check before uploading the site. After publishing content or metadata updates, crawlers and social networks may need time to refresh their cached previews.
 
 ### Appointment requests
 
@@ -68,7 +84,7 @@ The form validates details and prepares a request that visitors can review and c
 
 ### Sample media
 
-The supplied image URL is used throughout the preview. The video is used in the gallery video dialog, with controls and a loading-error message. These external providers may restrict access or expire URLs. Replace them with your own stable media before launch. For local media paths, use `/your-file.jpg` and `assetPath` when rendering, to account for a project base path.
+The supplied hospital photograph in `media.image` is used on Home and About. Doctor photos use each doctor's `image`. Department cover photos use each department's `image`; gallery photos/videos use `url` and `thumbnail`. Imaging still has a clearly labelled placeholder until its own photograph is supplied. Each `sample` flag controls its own label, so real photos are displayed without sample labels or color blending. For local media paths, use `/your-file.jpg` to account for a project base path. The video URL in `media.video` remains available for future gallery entries.
 
 ## GitHub Pages
 

@@ -3,15 +3,24 @@
 import { useEffect, useRef, useState } from "react";
 import { assetPath, data, type GalleryItem } from "@/lib/data";
 import { Icon } from "./icons";
-import { SampleImage } from "./ui";
+import { Eyebrow, SampleImage } from "./ui";
 
-export function Gallery() {
+export function Gallery({
+  department,
+  title,
+  description,
+}: {
+  department?: string;
+  title?: string;
+  description?: string;
+}) {
   const [filter, setFilter] = useState("All media");
   const [selected, setSelected] = useState<GalleryItem | null>(null);
   const [videoError, setVideoError] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const previousFocus = useRef<HTMLElement | null>(null);
-  const items = data.gallery.filter(
+  const media = data.gallery.filter((item) => !department || item.department === department);
+  const items = media.filter(
     (item) =>
       filter === "All media" ||
       (filter === "Photos" && item.type === "photo") ||
@@ -36,13 +45,22 @@ export function Gallery() {
   };
   return (
     <section className="section">
+      {title && (
+        <div className="section-heading">
+          <div>
+            <Eyebrow>A LOOK AROUND</Eyebrow>
+            <h2>{title}</h2>
+          </div>
+          {description && <p>{description}</p>}
+        </div>
+      )}
       <div className="gallery-toolbar">
         <div className="filter-tabs" aria-label="Filter gallery">
           {[
             "All media",
-            "Photos",
-            "Videos",
-            ...new Set(data.gallery.map((item) => item.category)),
+            ...(media.some((item) => item.type === "photo") ? ["Photos"] : []),
+            ...(media.some((item) => item.type === "video") ? ["Videos"] : []),
+            ...(!department ? new Set(media.map((item) => item.category)) : []),
           ].map((item) => (
             <button
               key={item}
@@ -90,7 +108,7 @@ export function Gallery() {
           </button>
         ))}
       </div>
-      {data.gallery.some((item) => item.sample) && (
+      {media.some((item) => item.sample) && (
         <p className="quiet-note">
           Sample images and video shown for preview. Hospital media will be added here.
         </p>

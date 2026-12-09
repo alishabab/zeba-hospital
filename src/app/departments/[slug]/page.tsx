@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { data } from "@/lib/data";
 import { Icon } from "@/components/icons";
 import { AppointmentCTA, Documents, Eyebrow, PageHero, SampleImage } from "@/components/ui";
+import { Gallery } from "@/components/gallery";
+import { buildPageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -16,7 +18,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const department = data.departments.find((item) => item.slug === slug);
-  return { title: department?.name ?? "Department" };
+  if (!department) notFound();
+  return buildPageMetadata({
+    path: `/departments/${department.slug}/`,
+    title: department.seo.title,
+    description: department.seo.description,
+  });
 }
 
 export default async function DepartmentPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -37,9 +44,15 @@ export default async function DepartmentPage({ params }: { params: Promise<{ slu
       </PageHero>
       <div className="container">
         <section className="section department-detail">
-          <SampleImage alt={`${department.name} department`} src={department.image} />
+          <SampleImage
+            alt={`${department.name} department`}
+            src={department.image}
+            sample={department.sample}
+          />
           <div>
-            <Eyebrow>{department.name.toUpperCase()} AT ZEBA SAIFI</Eyebrow>
+            <Eyebrow>
+              {department.name.toUpperCase()} AT {data.hospital.name.toUpperCase()}
+            </Eyebrow>
             <h2>
               Let’s make your
               <br />
@@ -65,10 +78,14 @@ export default async function DepartmentPage({ params }: { params: Promise<{ slu
             </div>
           </div>
         </section>
-        <Documents
-          documents={department.documents}
-          description={`NOCs and licences for our ${department.name.toLowerCase()} department. Hospital-approved documents will appear here when uploaded.`}
-        />
+        <Documents documents={department.documents} description={department.documentsDescription} />
+        {data.gallery.some((item) => item.department === department.slug) && (
+          <Gallery
+            department={department.slug}
+            title={department.galleryTitle}
+            description={department.galleryDescription}
+          />
+        )}
         <AppointmentCTA />
         <div className="section-spacer" />
       </div>

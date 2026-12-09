@@ -21,10 +21,7 @@ export function Brand({ light = false }: { light?: boolean }) {
         width={56}
         height={56}
       />
-      <span>
-        {data.hospital.brandName}
-        <span className="brand-subtitle">{data.hospital.brandSubtitle}</span>
-      </span>
+      <span className="brand-name">{data.hospital.name}</span>
     </Link>
   );
 }
@@ -185,7 +182,9 @@ export function Footer() {
             <Icon name="heart" size={13} />
           </span>
         </div>
-        <p className="sample-footer">{data.hospital.sampleNotice}</p>
+        {data.hospital.sampleNotice && (
+          <p className="sample-footer">{data.hospital.sampleNotice}</p>
+        )}
       </div>
     </footer>
   );

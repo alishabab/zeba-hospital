@@ -5,13 +5,18 @@
     "description": "Thoughtful care. Clear answers. A team that puts you first. Welcome to a place where your health feels a little more personal.",
     "email": "",
     "phone": "",
-    "address": "Hospital address will be added soon.",
+    "address": "Pakwara Road, Said Nagli, Amroha, UP 244242",
     "hours": "Contact the hospital for consultation timings.",
     "bookingUrl": "",
-    "sampleNotice": "This website currently includes sample profiles and media. Please contact the hospital to confirm services, doctors and availability.",
-    "brandName": "Zeba Saifi",
+    "sampleNotice": "",
     "logo": "/logo.png",
-    "brandSubtitle": "H O S P I T A L"
+    "postalAddress": {
+      "streetAddress": "Pakwara Road",
+      "addressLocality": "Said Nagli, Amroha",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "244242",
+      "addressCountry": "IN"
+    }
   },
   "navigation": [
     {
@@ -36,9 +41,9 @@
     }
   ],
   "media": {
-    "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+    "image": "https://ik.imagekit.io/esduk8ur3/hospital-1.jpg",
     "video": "https://file-examples.com/storage/fe6a12a2b66b152a2a12234/2017/04/file_example_MP4_480_1_5MG.mp4",
-    "sample": true
+    "sample": false
   },
   "values": [
     {
@@ -87,7 +92,15 @@
           "url": null
         }
       ],
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
+      "sample": true,
+      "galleryTitle": "A look inside our department.",
+      "galleryDescription": "Explore photos from our imaging department.",
+      "documentsDescription": "View available NOCs and licences for our imaging department. Additional documents will be added here when available.",
+      "seo": {
+        "title": "Imaging Department",
+        "description": "Explore the Imaging department at Zeba Saifi Hospital in Said Nagli, Amroha. Find diagnostic imaging enquiries, visit guidance and department documents."
+      }
     },
     {
       "slug": "pharmacy",
@@ -104,181 +117,114 @@
       "visitNote": "Bring a valid prescription when visiting the pharmacy. Contact the hospital to check opening hours and medicine availability before your visit.",
       "documents": [
         {
-          "id": "pharmacy-noc",
-          "title": "Pharmacy NOC",
-          "type": "No-objection certificate",
-          "status": "Awaiting hospital document",
-          "url": null
-        },
-        {
           "id": "pharmacy-licence",
           "title": "Pharmacy licence",
           "type": "Drug licence",
-          "status": "Awaiting hospital document",
-          "url": null
+          "status": "Available to view",
+          "url": "https://ik.imagekit.io/esduk8ur3/pharmacy-licence.pdf"
         }
       ],
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+      "image": "https://ik.imagekit.io/esduk8ur3/pharmacy-3.jpeg",
+      "sample": false,
+      "galleryTitle": "A look inside our pharmacy.",
+      "galleryDescription": "Explore photos from our pharmacy department.",
+      "documentsDescription": "View available NOCs and licences for our pharmacy department. Additional documents will be added here when available.",
+      "seo": {
+        "title": "Pharmacy Department",
+        "description": "Visit the Pharmacy department at Zeba Saifi Hospital in Said Nagli, Amroha. View pharmacy photographs, prescription guidance and the pharmacy licence."
+      }
     }
   ],
   "doctors": [
     {
-      "id": "aisha-khan",
-      "name": "Dr. Aisha Khan",
-      "specialty": "General Medicine",
+      "id": "shadab-ali",
+      "name": "Dr Shadab Ali",
       "qualification": "MBBS, MD",
-      "experience": "12 years",
-      "languages": ["English", "Hindi", "Urdu"],
-      "days": "Mon, Wed, Fri",
-      "time": "10:00 AM – 1:00 PM",
-      "initials": "AK",
+      "image": "https://ik.imagekit.io/esduk8ur3/dr-shadab-ali.jpeg",
+      "specialty": null,
+      "experience": null,
+      "languages": [],
+      "days": null,
+      "time": null,
       "color": "blue",
       "featured": true,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+      "sample": false
     },
     {
-      "id": "rahul-sharma",
-      "name": "Dr. Rahul Sharma",
-      "specialty": "Radiology",
+      "id": "firdaus-parveen",
+      "name": "Dr Firdaus Parveen",
       "qualification": "MBBS, MD",
-      "experience": "10 years",
-      "languages": ["English", "Hindi"],
-      "days": "Tue, Thu, Sat",
-      "time": "11:00 AM – 2:00 PM",
-      "initials": "RS",
-      "color": "peach",
-      "featured": true,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
-    },
-    {
-      "id": "sana-saifi",
-      "name": "Dr. Sana Saifi",
-      "specialty": "Family Medicine",
-      "qualification": "MBBS, DNB",
-      "experience": "8 years",
-      "languages": ["English", "Hindi", "Urdu"],
-      "days": "Mon, Tue, Thu",
-      "time": "4:00 PM – 7:00 PM",
-      "initials": "SS",
+      "image": "https://ik.imagekit.io/esduk8ur3/female-avatar.jpg",
+      "specialty": null,
+      "experience": null,
+      "languages": [],
+      "days": null,
+      "time": null,
       "color": "sage",
       "featured": true,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
-    },
-    {
-      "id": "arjun-mehta",
-      "name": "Dr. Arjun Mehta",
-      "specialty": "General Medicine",
-      "qualification": "MBBS, MD",
-      "experience": "9 years",
-      "languages": ["English", "Hindi"],
-      "days": "Wed, Fri, Sat",
-      "time": "9:00 AM – 12:00 PM",
-      "initials": "AM",
-      "color": "lavender",
-      "featured": false,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
-    },
-    {
-      "id": "noor-ahmed",
-      "name": "Dr. Noor Ahmed",
-      "specialty": "Radiology",
-      "qualification": "MBBS, DNB",
-      "experience": "7 years",
-      "languages": ["English", "Urdu"],
-      "days": "Mon, Wed, Sat",
-      "time": "2:00 PM – 5:00 PM",
-      "initials": "NA",
-      "color": "sage",
-      "featured": false,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
-    },
-    {
-      "id": "meera-gupta",
-      "name": "Dr. Meera Gupta",
-      "specialty": "Family Medicine",
-      "qualification": "MBBS, MD",
-      "experience": "11 years",
-      "languages": ["English", "Hindi"],
-      "days": "Tue, Thu, Fri",
-      "time": "10:00 AM – 1:00 PM",
-      "initials": "MG",
-      "color": "peach",
-      "featured": false,
-      "sample": true,
-      "image": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws="
+      "sample": false
     }
   ],
   "gallery": [
     {
-      "id": "welcome",
-      "title": "A warm welcome",
-      "description": "Reception and patient services",
+      "id": "hospital-1",
+      "title": "Zeba Saifi Hospital",
+      "description": "Our hospital",
       "type": "photo",
       "category": "Our hospital",
+      "department": null,
       "featured": true,
-      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
+      "url": "https://ik.imagekit.io/esduk8ur3/hospital-1.jpg",
+      "thumbnail": "https://ik.imagekit.io/esduk8ur3/hospital-1.jpg",
+      "sample": false
     },
     {
-      "id": "imaging",
-      "title": "A closer look at imaging",
-      "description": "Our imaging department",
-      "type": "photo",
-      "category": "Departments",
-      "featured": true,
-      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
-    },
-    {
-      "id": "pharmacy",
-      "title": "Here for your everyday care",
+      "id": "pharmacy-1",
+      "title": "Pharmacy — view 1",
       "description": "Our pharmacy",
       "type": "photo",
-      "category": "Departments",
+      "category": "Pharmacy",
+      "department": "pharmacy",
       "featured": true,
-      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
+      "url": "https://ik.imagekit.io/esduk8ur3/pharmacy-1.jpeg",
+      "thumbnail": "https://ik.imagekit.io/esduk8ur3/pharmacy-1.jpeg",
+      "sample": false
     },
     {
-      "id": "tour",
-      "title": "Step inside our hospital",
-      "description": "A video introduction",
-      "type": "video",
-      "category": "Our hospital",
-      "featured": false,
-      "url": "https://file-examples.com/storage/fe6a12a2b66b152a2a12234/2017/04/file_example_MP4_480_1_5MG.mp4",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
-    },
-    {
-      "id": "consultation",
-      "title": "Space to feel at ease",
-      "description": "Consultation spaces",
+      "id": "pharmacy-2",
+      "title": "Pharmacy — view 2",
+      "description": "Our pharmacy",
       "type": "photo",
-      "category": "Our hospital",
-      "featured": false,
-      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
+      "category": "Pharmacy",
+      "department": "pharmacy",
+      "featured": true,
+      "url": "https://ik.imagekit.io/esduk8ur3/pharmacy-2.jpeg",
+      "thumbnail": "https://ik.imagekit.io/esduk8ur3/pharmacy-2.jpeg",
+      "sample": false
     },
     {
-      "id": "team",
-      "title": "The people behind your care",
-      "description": "Meet our team",
+      "id": "pharmacy-3",
+      "title": "Pharmacy — view 3",
+      "description": "Our pharmacy",
       "type": "photo",
-      "category": "Our team",
+      "category": "Pharmacy",
+      "department": "pharmacy",
       "featured": false,
-      "url": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "thumbnail": "https://media.istockphoto.com/id/1973365581/vector/sample-ink-rubber-stamp.jpg?s=612x612&w=0&k=20&c=_m6hNbFtLdulg3LK5LRjJiH6boCb_gcxPvRLytIz0Ws=",
-      "sample": true
+      "url": "https://ik.imagekit.io/esduk8ur3/pharmacy-3.jpeg",
+      "thumbnail": "https://ik.imagekit.io/esduk8ur3/pharmacy-3.jpeg",
+      "sample": false
+    },
+    {
+      "id": "pharmacy-4",
+      "title": "Pharmacy — view 4",
+      "description": "Our pharmacy",
+      "type": "photo",
+      "category": "Pharmacy",
+      "department": "pharmacy",
+      "featured": false,
+      "url": "https://ik.imagekit.io/esduk8ur3/pharmacy-4.jpeg",
+      "thumbnail": "https://ik.imagekit.io/esduk8ur3/pharmacy-4.jpeg",
+      "sample": false
     }
   ],
   "documents": [
@@ -326,7 +272,7 @@
     },
     {
       "question": "How can I find the right doctor?",
-      "answer": "Visit Find a doctor to search by name or specialty and filter by specialty and language. The current profiles are sample data and should be confirmed with the hospital."
+      "answer": "Visit Find a doctor to search by name or qualification. Specialty and language filters appear when those details are available. Contact the hospital to confirm consultation timings."
     }
   ],
   "content": {
@@ -409,6 +355,36 @@
       "title": "A little closer.",
       "titleLine": "A little more cared for.",
       "description": "Compassion is at the heart of everything we do."
+    }
+  },
+  "seo": {
+    "siteUrl": "https://alishabab.github.io/zeba-hospital/",
+    "locale": "en_IN",
+    "pages": {
+      "home": {
+        "title": "Zeba Saifi Hospital in Said Nagli, Amroha",
+        "description": "Zeba Saifi Hospital on Pakwara Road, Said Nagli, Amroha, UP 244242. Explore our doctors, imaging and pharmacy departments, and plan your visit."
+      },
+      "gallery": {
+        "title": "Hospital & Pharmacy Gallery",
+        "description": "See photos of Zeba Saifi Hospital and its pharmacy in Said Nagli, Amroha. Explore hospital and department images before your visit."
+      },
+      "departments": {
+        "title": "Imaging & Pharmacy Departments",
+        "description": "Explore the Imaging and Pharmacy departments at Zeba Saifi Hospital in Said Nagli, Amroha, with visit guidance, photographs and available licences."
+      },
+      "doctors": {
+        "title": "Find a Doctor",
+        "description": "Find doctors at Zeba Saifi Hospital in Said Nagli, Amroha. Search doctor profiles, view qualifications and prepare an appointment request."
+      },
+      "about": {
+        "title": "About Our Hospital, NOCs & Licences",
+        "description": "Learn about Zeba Saifi Hospital on Pakwara Road, Said Nagli, Amroha. Find our address, hospital information and available NOCs and licences."
+      },
+      "appointment": {
+        "title": "Request an Appointment",
+        "description": "Plan a visit to Zeba Saifi Hospital in Said Nagli, Amroha. Choose a doctor and preferred date, then prepare a request for hospital confirmation."
+      }
     }
   }
 }

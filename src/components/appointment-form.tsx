@@ -61,8 +61,9 @@ export function AppointmentForm() {
             <h2>Your request is ready.</h2>
             <p className="summary-notice">
               <strong>No appointment has been booked or sent.</strong> Share these details with the
-              hospital to confirm your appointment. Sample doctors must be verified with the
-              hospital.
+              hospital to confirm your appointment.
+              {data.doctors.some((item) => item.sample) &&
+                " Sample doctors must be verified with the hospital."}
             </p>
             <pre className="request-text">{requestText}</pre>
             <div className="summary-actions">
@@ -174,7 +175,8 @@ export function AppointmentForm() {
                     <option value="">Help me choose a doctor</option>
                     {data.doctors.map((item) => (
                       <option key={item.id} value={item.id}>
-                        {item.name} — {item.specialty}
+                        {item.name}
+                        {item.specialty ? ` — ${item.specialty}` : ""}
                         {item.sample ? " (sample)" : ""}
                       </option>
                     ))}

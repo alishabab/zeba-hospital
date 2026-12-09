@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { data } from "@/lib/data";
 import { Icon, type IconName } from "@/components/icons";
 import { AppointmentCTA, Documents, Eyebrow, PageHero, SampleImage } from "@/components/ui";
 
-export const metadata: Metadata = { title: "About us" };
+export const metadata = pageMetadata("about");
 export default function AboutPage() {
   return (
     <>
@@ -25,7 +25,7 @@ export default function AboutPage() {
               <span>{data.hospital.tagline}</span>
             </div>
           </div>
-          <SampleImage alt="Zeba Saifi Hospital building" />
+          <SampleImage alt={`${data.hospital.name} building`} />
         </section>
         <section className="about-values">
           <Eyebrow>{data.content.about.valuesEyebrow}</Eyebrow>

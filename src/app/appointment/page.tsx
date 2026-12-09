@@ -1,9 +1,9 @@
+import { pageMetadata } from "@/lib/seo";
 import { data } from "@/lib/data";
-import type { Metadata } from "next";
 import { Suspense } from "react";
 import { AppointmentForm } from "@/components/appointment-form";
 import { FAQ, PageHero } from "@/components/ui";
-export const metadata: Metadata = { title: "Book an appointment" };
+export const metadata = pageMetadata("appointment");
 export default function AppointmentPage() {
   return (
     <>

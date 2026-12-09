@@ -60,7 +60,7 @@ export function SampleImage({
   sample?: boolean;
 }) {
   return (
-    <div className={`sample-image ${className}`}>
+    <div className={`sample-image ${sample ? "is-sample" : "is-photo"} ${className}`}>
       <img
         src={assetPath(src)}
         alt={sample ? `${alt} — sample image placeholder` : alt}
@@ -101,13 +101,15 @@ export function DepartmentCard({ department, index }: { department: Department; 
 export function DoctorCard({ doctor }: { doctor: Doctor }) {
   return (
     <article className="doctor-card">
-      <div className={`doctor-photo ${doctor.color}`}>
+      <div
+        className={`doctor-photo ${doctor.color ?? "blue"} ${doctor.sample ? "is-sample" : "is-photo"}`}
+      >
         <img
           src={assetPath(doctor.image)}
           alt={doctor.sample ? `Placeholder for ${doctor.name}; sample profile` : doctor.name}
           loading="lazy"
         />
-        <span className="doctor-specialty">{doctor.specialty}</span>
+        {doctor.specialty && <span className="doctor-specialty">{doctor.specialty}</span>}
         {doctor.sample && <span className="sample-profile">Sample profile</span>}
       </div>
       <div className="doctor-card-body">
@@ -119,20 +121,28 @@ export function DoctorCard({ doctor }: { doctor: Doctor }) {
         </div>
         <p className="doctor-qualification">
           {doctor.qualification}
-          <span>·</span>
-          {doctor.experience} of experience
+          {doctor.experience && (
+            <>
+              <span>·</span>
+              {doctor.experience} of experience
+            </>
+          )}
         </p>
-        <p className="doctor-languages">
-          <Icon name="language" size={15} />
-          {doctor.languages.join(", ")}
-        </p>
-        <div className="doctor-availability">
-          <Icon name="calendar" size={15} />
-          <span>
-            {doctor.days}
-            <small>{doctor.time}</small>
-          </span>
-        </div>
+        {!!doctor.languages?.length && (
+          <p className="doctor-languages">
+            <Icon name="language" size={15} />
+            {doctor.languages.join(", ")}
+          </p>
+        )}
+        {(doctor.days || doctor.time) && (
+          <div className="doctor-availability">
+            <Icon name="calendar" size={15} />
+            <span>
+              {doctor.days}
+              {doctor.time && <small>{doctor.time}</small>}
+            </span>
+          </div>
+        )}
         <Link className="doctor-book" href={`/appointment/?doctor=${doctor.id}`}>
           Request an appointment
           <Icon name="diagonal" size={18} />

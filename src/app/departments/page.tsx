@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { data } from "@/lib/data";
 import { AppointmentCTA, DepartmentCard, PageHero } from "@/components/ui";
 
-export const metadata: Metadata = { title: "Our departments" };
+export const metadata = pageMetadata("departments");
 export default function DepartmentsPage() {
   return (
     <>
