@@ -74,7 +74,9 @@ All eight public pages export unique titles and descriptions, canonical URLs, Op
 
 `sitemap.xml` lists every public page and department. `robots.txt` allows crawling and references that sitemap; 404 pages remain `noindex`. On a GitHub Pages project site, this robots file lives beneath the repository subpath. Crawlers only apply robots rules served from the domain root, so the domain owner's root robots file remains authoritative. The sitemap can still be submitted directly to a search engine.
 
-Set `seo.siteUrl` to the full public site URL, including any project subpath. Its initial value is the default GitHub Pages URL for this repository. The GitHub Actions deployment overrides it with the actual Pages URL through `NEXT_PUBLIC_SITE_URL`, including custom domains. For other hosts, update the JSON value or supply that build-time environment variable. URLs use the public site address even when previewed on localhost.
+`seo.siteUrl` is set to `https://zebahospital.com/` and is the source for canonical URLs, Open Graph URLs, the sitemap and structured data. The deployment workflow uses this JSON value, so a GitHub Pages URL cannot overwrite the chosen domain. An explicit `NEXT_PUBLIC_SITE_URL` build-time environment variable remains available for other deployments. URLs use the public site address even when previewed on localhost.
+
+For GitHub Pages, set **Settings → Pages → Custom domain** to `zebahospital.com` and configure the domain's DNS for GitHub Pages. The workflow reads the correct asset base path from the Pages settings; a custom domain serves the site from `/`. Custom Actions deployments configure the domain in GitHub's Pages settings rather than a `CNAME` file.
 
 Run `npm run check:seo` after building to verify the exported metadata, hospital image, unique descriptions, structured address, sitemap coverage and 404 indexing. The deployment workflow runs this check before uploading the site. After publishing content or metadata updates, crawlers and social networks may need time to refresh their cached previews.
 
